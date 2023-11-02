@@ -4,4 +4,5 @@
         <li><a href="https://github.com/10-rolling/rollingPolling/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">🫂 팀 규칙</a></li>
         <li><a href="https://github.com/10-rolling/rollingPolling/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99">⌨️ 개발 규칙</a></li>
     </ul>
+<h1>📝 회의록 </h1>
     
