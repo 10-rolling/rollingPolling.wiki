@@ -15,7 +15,7 @@
 
 <br>
 
-## 기술 스택
+## ⚙️ 기술 스택
 |카테고리|스택|
 |:---:|:---:|
 |공통|<img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat&logo=Prettier&logoColor=white" /><img src="https://img.shields.io/badge/StyleLint-263238?style=flat&logo=StyleLint&logoColor=white" /><img src="https://img.shields.io/badge/EsLint-4B32C3?style=flat&logo=EsLint&logoColor=white" /><img src="https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white" />|
