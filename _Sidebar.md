@@ -6,5 +6,5 @@
     </ul>
 <h1>📝 회의록 </h1>
     <ul>
-        <li><a href="https://github.com/orgs/10-rolling/discussions/categories/daily_meeting">회의록 모음</a></li>
+        <li><a href="https://github.com/orgs/10-rolling/discussions/categories/daily_meeting">🗂️ 회의록 모음</a></li>
     </ul>
