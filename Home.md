@@ -27,6 +27,44 @@
 
 <br>
 
+## 📂 디렉토리 구조
+```
+.github``
+├── DISCUSSION_TEMPLATE``
+│       └── Daily_Meeting.yml``
+├── ISSUE_TEMPLATE``
+│       └── bug.yml
+│       └── feature.yml
+│       └── refactor.yml
+├── workflows``
+│       └── ci.yml
+│       └── delete-merged-branch-config.yml
+├── auto_assign.yml
+├── CODEOWNERS
+└── PULL_REQUEST_TEMPLATE.md
+
+public
+
+src
+├── assets
+│       └── fonts
+│       └── images
+│       └── icons
+├── components (기능 별 폴더로 나누기)
+│       └── button
+│       └── ...
+├── constants
+├── hooks
+├── libs
+│       └── api
+├── pages
+├── router
+├── styles
+│       └── GlobalStyle
+│       └── theme
+└── utils
+```
+
 ## 📋 노션
 <a href="https://www.notion.so/10-148a5dcefeca466b8110432eb66ce95a?pvs=4">노션 링크</a>
 
