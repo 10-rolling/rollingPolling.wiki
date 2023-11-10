@@ -1,4 +1,3 @@
-# GitHub Branch 전략
 ![image](https://github.com/10-rolling/rollingPolling/assets/49686619/c28e85c1-8547-4707-8afc-3acc85bd8ea3)
 
 
