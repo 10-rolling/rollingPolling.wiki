@@ -1,3 +1,4 @@
+![타이틀 사진](https://github.com/10-rolling/rollingPolling/assets/49686619/5774fa34-0e18-48e7-a755-269648ffd0bb)
 # 📝 롤링폴링
 추억의 롤링 페이퍼를 웹 상에서도 즐길 수 있는 플랫폼인 '롤링' 서비스
 
