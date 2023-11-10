@@ -3,7 +3,7 @@
 
 <br>
 
-### 개발기간
+### 📅 개발기간
 2023-11-03 ~ 2023-11-16
 
 <br>
@@ -26,8 +26,8 @@
 
 <br>
 
-## 노션
-📋<a href="https://www.notion.so/10-148a5dcefeca466b8110432eb66ce95a?pvs=4">노션</a>
+## 📋 노션
+<a href="https://www.notion.so/10-148a5dcefeca466b8110432eb66ce95a?pvs=4">노션 링크</a>
 
 <br>
 
