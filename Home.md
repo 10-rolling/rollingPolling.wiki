@@ -27,7 +27,7 @@
 <br>
 
 ## 노션
-📋<a href="https://ballistic-jaw-8b4.notion.site/10-73a8c921910946f6b9bb98d8e18cb11a?pvs=4">노션</a>
+📋<a href="https://www.notion.so/10-148a5dcefeca466b8110432eb66ce95a?pvs=4">노션</a>
 
 <br>
 
