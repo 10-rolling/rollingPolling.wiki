@@ -29,14 +29,14 @@
 
 ## 📂 디렉토리 구조
 ```
-.github``
-├── DISCUSSION_TEMPLATE``
-│       └── Daily_Meeting.yml``
-├── ISSUE_TEMPLATE``
+.github
+├── DISCUSSION_TEMPLATE
+│       └── Daily_Meeting.yml
+├── ISSUE_TEMPLATE
 │       └── bug.yml
 │       └── feature.yml
 │       └── refactor.yml
-├── workflows``
+├── workflows
 │       └── ci.yml
 │       └── delete-merged-branch-config.yml
 ├── auto_assign.yml
